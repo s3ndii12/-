@@ -1,0 +1,2820 @@
+
+<!doctype html>
+<html lang="ar" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../index.html">
+      
+      
+        <link rel="next" href="../mosques/01-intro.html">
+      
+      
+      <link rel="icon" href="../img/logo_ministry.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.20">
+    
+    
+      
+        <title>إنشاء تذكرة - </title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.e53b48f4.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../styles.css">
+    
+      <link rel="stylesheet" href="../css/page-titles.css">
+    
+      <link rel="stylesheet" href="../css/chatbot.css">
+    
+      <link rel="stylesheet" href="../css/device-mobile.css">
+    
+      <link rel="stylesheet" href="../css/footer-legal.css">
+    
+      <link rel="stylesheet" href="../css/last-updated-fab.css">
+    
+      <link rel="stylesheet" href="../css/section-pager.css">
+    
+      <link rel="stylesheet" href="../css/header-datetime.css">
+    
+      <link rel="stylesheet" href="../css/support-ticket.css">
+    
+      <link rel="stylesheet" href="../css/faq.css">
+    
+      <link rel="stylesheet" href="../css/timeline.css">
+    
+      <link rel="stylesheet" href="../css/unit-sections.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="rtl" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden>
+        
+      </div>
+    
+    
+      
+<header class="md-header mh-header" data-md-component="header" role="banner" dir="rtl">
+  <div class="mh-inner">
+    <!-- زر القائمة (أقصى اليمين) -->
+    <label class="mh-burger" for="__drawer" aria-label="القائمة" title="القائمة">
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <rect x="3" y="6" width="18" height="2" rx="1"></rect>
+        <rect x="3" y="11" width="18" height="2" rx="1"></rect>
+        <rect x="3" y="16" width="18" height="2" rx="1"></rect>
+      </svg>
+    </label>
+
+    <!-- البراند (كما هو تمامًا) -->
+    <a class="mh-brand" href=".." title="">
+      <img class="mh-lockup" src="../img/logo_ministry.svg"
+           alt="وزارة الشؤون الإسلامية والدعوة والإرشاد – Ministry of Islamic Affairs, Dawah and Guidance">
+    </a>
+
+    <span class="mh-spacer" aria-hidden="true"></span>
+
+    <!-- البحث -->
+    <label class="mh-action mh-search" for="__search" aria-label="بحث" title="بحث">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M15.5 14h-.79l-.28-.27a6.2 6.2 0 1 0-.71.71l.27.28v.79L20 20.5l1.5-1.5L15.5 14zm-5.3 0A4.7 4.7 0 1 1 14.9 9.3 4.71 4.71 0 0 1 10.2 14z"></path>
+      </svg>
+    </label>
+
+    <!-- (اختياري) تبديل الثيم عبر Material -->
+    <div class="mh-action mh-palette" data-md-component="palette">
+      <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+    </div>
+
+    <!-- كتلة يسار الهيدر: التاريخ (الهلال معطّل مؤقتًا) -->
+    <div class="mh-left">
+      <!-- زر الوضع الليلي (الهلال) مُعطَّل مؤقتًا -->
+      <!--
+      <button id="night-toggle-btn" class="mh-action mh-night" type="button"
+              aria-label="الوضع الليلي" title="الوضع الليلي">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </button>
+      -->
+
+      <!-- التاريخ -->
+      <div id="mh-date-pill" class="date-pill" aria-live="polite" aria-label="التاريخ">
+        <span class="date-label">—</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- سكربت: تناوب هجري↔︎ميلادي بحركة انزلاق، كل 13 ثانية -->
+  <script>
+    (function () {
+      try {
+        var pill = document.getElementById('mh-date-pill');
+        if (!pill) return;
+        var label = pill.querySelector('.date-label');
+        if (!label) return;
+
+        function formatGregorian(d) {
+          try {
+            var weekday = new Intl.DateTimeFormat('ar', { weekday: 'long' }).format(d);
+            var day = new Intl.DateTimeFormat('ar', { day: '2-digit' }).format(d);
+            var month = new Intl.DateTimeFormat('en', { month: 'short' }).format(d);
+            return weekday + ' · ' + day + ' ' + month;
+          } catch (e) { return d.toLocaleDateString('ar'); }
+        }
+
+        function formatHijriIntl(d) {
+          var opts = { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' };
+          var locs = ['ar-SA-u-ca-islamic-umalqura', 'ar-SA-u-ca-islamic'];
+          for (var i = 0; i < locs.length; i++) {
+            try { return new Intl.DateTimeFormat(locs[i], opts).format(d); } catch (e) {}
+          }
+          return null;
+        }
+
+        function hijriFallback(d) {
+          function toJD(y, m, day) {
+            if (m <= 2) { y -= 1; m += 12; }
+            var A = Math.floor(y / 100), B = 2 - A + Math.floor(A / 4);
+            return Math.floor(365.25 * (y + 4716)) + Math.floor(30.6001 * (m + 1)) + day + B - 1524;
+          }
+          var jd = toJD(d.getFullYear(), d.getMonth() + 1, d.getDate());
+          var days = jd - 1948439;
+          var hYear = Math.floor((30 * days + 10646) / 10631);
+          var first = 1948439 + Math.floor((10631 * hYear - 10646) / 30);
+          var doy = jd - first + 1;
+          var hMonth = Math.min(12, Math.ceil(doy / 29.5));
+          var monthStart = Math.round((hMonth - 1) * 29.5);
+          var hDay = doy - monthStart;
+          var months = ['محرم','صفر','ربيع الأول','ربيع الآخر','جمادى الأولى','جمادى الآخرة','رجب','شعبان','رمضان','شوال','ذو القعدة','ذو الحجة'];
+          var weekday = new Intl.DateTimeFormat('ar', { weekday: 'long' }).format(d);
+          var dStr = new Intl.NumberFormat('ar').format(hDay);
+          var yStr = new Intl.NumberFormat('ar').format(hYear);
+          return weekday + ' · ' + dStr + ' ' + months[hMonth - 1] + ' ' + yStr;
+        }
+
+        function compute() {
+          var now = new Date();
+          var hijriIntl = formatHijriIntl(now);
+          var hijri = hijriIntl || hijriFallback(now);
+          var greg = formatGregorian(now);
+          return { hijri: hijri, greg: greg };
+        }
+
+        var cache = compute();
+        var showHijri = true;
+
+        function slideTo(text) {
+          label.classList.remove('slide-in');
+          label.classList.add('slide-out');
+          setTimeout(function () {
+            label.textContent = text;
+            label.classList.remove('slide-out');
+            label.classList.add('slide-in');
+          }, 200);
+        }
+
+        label.textContent = cache.hijri;
+        label.classList.add('slide-in');
+
+        setInterval(function () {
+          slideTo(showHijri ? cache.hijri : cache.greg);
+          showHijri = !showHijri;
+        }, 13000);
+
+        setInterval(function () { cache = compute(); }, 60000);
+      } catch (err) {
+        console && console.warn && console.warn('header datetime init failed:', err);
+      }
+    })();
+  </script>
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="تصفح" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="" class="md-nav__button md-logo" aria-label="" data-md-component="logo">
+      
+  <img src="../img/logo_ministry.svg" alt="logo">
+
+    </a>
+    
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    الصفحة الرئيسية
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+      <a href="index.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    طلب دعم تقني
+    
+  </span>
+  
+
+      </a>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    وحدة المساجد
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            وحدة المساجد
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mosques/01-intro.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    مقدمة وحدة المساجد
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mosques/02-create.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    إنشاء مسجد
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mosques/03-create-approve.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    اعتماد إنشاء مسجد
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mosques/04-audit.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    تدقيق بيانات مسجد
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mosques/05-audit-approve.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    اعتماد تدقيق بيانات مسجد
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mosques/06-edit.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    تعديل بيانات مسجد
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mosques/07-edit-approve.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    اعتماد تعديل بيانات مسجد
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mosques/08-browse-filter-aggregate.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    الإطلاع على بيانات المساجد وعوامل التصفية والتجميع
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    وحدة الزيارات
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            وحدة الزيارات
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../visits/01-intro.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    مقدمة وحدة الزيارات
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    الزيارات الاعتيادية
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            الزيارات الاعتيادية
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../visits/02-regular-visit.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    اعتيادية
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../visits/03-regular-visit-property-violations.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    التعديات على ممتلكات المسجد
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../visits/04-regular-visit-mosque-violations.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    المخالفات في المسجد
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    الزيارات غير الاعتيادية
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            الزيارات غير الاعتيادية
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../visits/05-non-regular-visit.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    اعتيادية
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../visits/06-non-regular-visit-property-violations.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    التعديات على ممتلكات المسجد
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../visits/07-non-regular-visit-mosque-violations.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    المخالفات في المسجد
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_4" id="__nav_4_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    زيارات الجمعة
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_4">
+            <span class="md-nav__icon md-icon"></span>
+            زيارات الجمعة
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../visits/08-friday-visit.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    اعتيادية
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../visits/09-friday-visit-property-violations.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    التعديات على ممتلكات المسجد
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../visits/10-friday-visit-mosque-violations.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    المخالفات في المسجد
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_5" id="__nav_4_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    زيارات مصليات العيد
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_5">
+            <span class="md-nav__icon md-icon"></span>
+            زيارات مصليات العيد
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../visits/11-eid-musalla-visit.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    اعتيادية
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../visits/12-eid-musalla-mosque-violations.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    المخالفات في مصلى العيد
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_6" id="__nav_4_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    زيارات أراضي المساجد الشاغرة
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_6">
+            <span class="md-nav__icon md-icon"></span>
+            زيارات أراضي المساجد الشاغرة
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../visits/14-vacant-land-visit.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    اعتيادية
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../visits/15-vacant-land-property-violations.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    التعديات على أراضي المسجد الشاغرة
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../visits/16-browse-filter-aggregate.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    الإطلاع على بيانات الزيارات وعوامل تصفية البيانات وتجميعها
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    وحدة إدارة المنسوبين
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            وحدة إدارة المنسوبين
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../employees/01-intro.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    مقدمة وحدة إدارة المنسوبين
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    وحدة أصول المساجد
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            وحدة أصول المساجد
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../assets/01-intro.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    مقدمة وحدة أصول المساجد
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../assets/02-register-allocation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    تسجيل قرار تخصيص أرض أو مجموعة أراضي شاغرة/غير شاغرة
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../assets/03-audit-allocation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    تدقيق قرار تخصيص أرض أو مجموعة أراضي شاغرة/غير شاغرة
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../assets/04-approve-allocation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    اعتماد قرار تخصيص أرض أو مجموعة أراضي شاغرة/غير شاغرة
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../assets/05-register-vacant-land.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    تسجيل أرض شاغرة مرتبطة بقرار تخصيص/غير مرتبطة بقرار تخصيص
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../assets/06-audit-vacant-land.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    تدقيق أرض شاغرة مرتبطة بقرار تخصيص/غير مرتبطة بقرار تخصيص
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../assets/07-approve-vacant-land.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    اعتماد أرض شاغرة مرتبطة بقرار تخصيص/غير مرتبطة بقرار تخصيص
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../assets/08-link-mosque-to-land.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    ربط مسجد قائم ببيانات الأرض وإرفاق المستندات
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../assets/09-audit-link-mosque-to-land.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    تدقيق ربط مسجد قائم ببيانات الأرض وإرفاق المستندات
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../assets/10-approve-link-mosque-to-land.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    اعتماد ربط مسجد قائم ببيانات الأرض وإرفاق المستندات
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../assets/11-assign-vacant-land-inspector.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    إسناد أرض شاغرة لمراقب وتنفيذ زيارات الأراضي الشاغرة
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../assets/12-browse-filter-aggregate.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    الإطلاع على بيانات الأصول وعوامل التصفية والتجميع
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    وحدة صيانة المساجد
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            وحدة صيانة المساجد
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../maintenance/01-intro.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    مقدمة وحدة صيانة المساجد
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../maintenance/03-entry.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    تسجيل متعهد صيانة
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../maintenance/02-company-member.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    تسجيل عضو شركة صيانة
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../maintenance/04-reviewer.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    إدراج عقد صيانة
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../maintenance/05-approver.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    اعتماد عقد صيانة
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    وحدة تبرعات المساجد
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            وحدة تبرعات المساجد
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../donations/01-intro.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    مقدمة وحدة تبرعات المساجد
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    وحدة تعاميم يوم الجمعة
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            وحدة تعاميم يوم الجمعة
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../friday/01-intro.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    مقدمة وحدة تعاميم يوم الجمعة
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" >
+        
+          
+          <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    وحدة فواتير خدمات المساجد
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            وحدة فواتير خدمات المساجد
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../service-bills/01-intro.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    مقدمة وحدة فواتير خدمات المساجد
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" >
+        
+          
+          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    وحدة لوحة المؤشرات
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11">
+            <span class="md-nav__icon md-icon"></span>
+            وحدة لوحة المؤشرات
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dashboard/01-intro.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    مقدمة وحدة لوحة المؤشرات
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12" >
+        
+          
+          <label class="md-nav__link" for="__nav_12" id="__nav_12_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    وحدة التقارير
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_12_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12">
+            <span class="md-nav__icon md-icon"></span>
+            وحدة التقارير
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reports/01-intro.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    مقدمة وحدة التقارير
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../filters/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    عوامل التصفية والبحث
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-ops/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    تجميع وفرز البيانات
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../faq/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    الأسئلة الشائعة
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mobile-guide/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    دليل تطبيق الجوال
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="جدول المحتويات">
+  
+  
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+  
+
+
+
+
+<!-- خلفية رمادية ممتدة بين الهيدر والفوتر فقط -->
+<div class="support-bleed-bg" aria-hidden="true"></div>
+
+<!-- ===== بوابة إنشاء التذكرة ===== -->
+<section class="support-bleed" aria-label="منطقة محتوى التذاكر">
+  <section id="ticket-box" dir="rtl" class="card" aria-label="نموذج إنشاء تذكرة"
+           data-hours="10:00-18:00">
+    <header class="box-head">
+      <h1 class="title">بوابة الدعم التقني</h1>
+      <p class="welcome">
+        فريق الدعم التقني للنظام الإلكتروني لإدارة شؤون المساجد يرحّب بكم.
+      </p>
+    </header>
+
+    <!-- ساعة دائرية بعقارب مع حلقة تشير أوقات الدوام -->
+    <div class="support-clock" role="group" aria-label="الساعة وحالة التوفّر">
+      <div class="clock" aria-label="الوقت الحالي">
+        <div class="ring" aria-hidden="true"></div>
+        <div class="dial">
+          <!-- أرقام عربية ١..١٢ (١٢ أعلى الساعة) -->
+          <div class="nums" aria-hidden="true">
+            <div class="num" style="--i:1">١</div>
+            <div class="num" style="--i:2">٢</div>
+            <div class="num" style="--i:3">٣</div>
+            <div class="num" style="--i:4">٤</div>
+            <div class="num" style="--i:5">٥</div>
+            <div class="num" style="--i:6">٦</div>
+            <div class="num" style="--i:7">٧</div>
+            <div class="num" style="--i:8">٨</div>
+            <div class="num" style="--i:9">٩</div>
+            <div class="num" style="--i:10">١٠</div>
+            <div class="num" style="--i:11">١١</div>
+            <div class="num" style="--i:12">١٢</div>
+          </div>
+
+          <!-- عقارب -->
+          <div class="hand hour"  aria-hidden="true"></div>
+          <div class="hand minute" aria-hidden="true"></div>
+          <div class="hand second" aria-hidden="true"></div>
+          <div class="center-cap" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="clock-info">
+        <div class="now" aria-live="polite">
+          الآن — <span class="now-time">--:--</span> <span class="city">(الرياض)</span>
+        </div>
+        <div class="status-line">
+          <span class="badge status online">الخدمة متاحة الآن</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- نص مخصص تحت الساعة -->
+    <div class="helper-notes" aria-label="تنويه">
+      <p>
+        يسعد فريق الدعم التقني بتواصلكم وخدمتكم والرد على استفساراتكم خلال ساعات العمل.
+        الرجاء إنشاء تذكرة دعم تقني وتعبئة الحقول بدقة لنتمكن من معالجة التذكرة بسرعة وسهولة.
+      </p>
+    </div>
+
+    <!-- زر فتح النموذج -->
+    <div class="preform">
+      <button id="open-form" class="btn-primary open-form" type="button"
+              aria-controls="ticket-form" aria-expanded="false">
+        إنشاء تذكرة دعم تقني
+      </button>
+    </div>
+
+    <!-- ===== النموذج: مخفي افتراضيًا ===== -->
+    <div id="ticket-form" class="form-panel" hidden>
+
+      <!-- ***** بداية: نموذج / منطق القالب (HTML) ***** -->
+      <form id="frm" class="form" autocomplete="off" novalidate>
+
+        <!-- نوع الطلب -->
+        <div class="field">
+          <label for="f_type">نوع الطلب *</label>
+          <select id="f_type" required>
+            <option value="" selected disabled>اختر النوع</option>
+            <option value="INC" data-label="عطل تقني">عطل تقني</option>
+            <option value="Q"   data-label="استفسار">استفسار</option>
+            <option value="PWD" data-label="استعادة كلمة المرور">استعادة كلمة المرور</option>
+            <option value="DEV" data-label="توثيق جهاز جوال جديد">توثيق جهاز جوال جديد</option>
+          </select>
+        </div>
+
+        <!-- الهوية العامة الإلزامية: الاسم الرباعي + رقم الهوية + تاريخ الميلاد -->
+        <div class="row cols-3" id="blk-ident">
+          <div class="field">
+            <label for="f_fullname">الاسم الرباعي *</label>
+            <input id="f_fullname" type="text" placeholder="مثال: محمد أحمد علي القحطاني">
+            <small>اكتب الاسم الرباعي بالعربية (٤ كلمات على الأقل).</small>
+          </div>
+
+          <div class="field">
+            <label for="f_nid">رقم الهوية *</label>
+            <input id="f_nid" type="tel" inputmode="numeric" maxlength="10" placeholder="مثال: 1234567890">
+            <small>مكوّن من 10 أرقام.</small>
+          </div>
+
+          <div class="field">
+            <label for="f_birth_display">تاريخ الميلاد *</label>
+            <div class="emp-birth-single">
+              <input id="f_birth_display" class="emp-birth-display" type="text"
+                     placeholder="اختر من التقويم (ميلادي) "
+                     readonly>
+              <input id="f_birth_picker" class="emp-birth-picker" type="date">
+            </div>
+          </div>
+        </div>
+
+        <!-- تصنيف المستخدم -->
+        <div class="row cols-2" id="blk-id">
+          <div class="field">
+            <label for="f_staffclass">تصنيف المستخدم *</label>
+            <select id="f_staffclass">
+              <option value="" selected disabled>اختر التصنيف</option>
+              <option value="AGENCY">وكالة الوزارة لشؤون المساجد</option>
+              <option value="BRANCH_MANAGER">مدير فرع</option>
+              <option value="ADMIN">إداري</option>
+              <option value="AUDITOR">مدقق</option>
+              <option value="SUPERVISOR">مشرف</option>
+              <option value="MONITOR">مراقب</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- نوع العطل / الأولوية / التأثير + الوحدة -->
+        <div class="row cols-3" id="blk-main">
+          <div class="field" id="fld-cat">
+            <label for="f_cat" id="lbl-cat">نوع العطل *</label>
+            <select id="f_cat">
+              <option value="" selected disabled>اختر نوع العطل</option>
+              <option value="PC"  data-label="نسخة الويب نظام مساجد">نسخة الويب نظام مساجد</option>
+              <option value="APP" data-label="تطبيق الجوال">تطبيق الجوال</option>
+            </select>
+          </div>
+
+          <!-- الوحدة -->
+          <div class="field" id="fld-unit">
+            <label for="f_unit" id="lbl-unit">الوحدة</label>
+            <select id="f_unit">
+              <option value="" selected disabled>اختر الوحدة</option>
+              <option value="MSJ">وحدة المساجد</option>
+              <option value="ASSETS">وحدة أصول المساجد</option>
+              <option value="VIS">وحدة الزيارات</option>
+              <option value="EMP">وحدة إدارة المنسوبين</option>
+              <option value="MTN">وحدة صيانة المساجد</option>
+              <option value="DON">وحدة التبرعات</option>
+              <option value="DASH">وحدة لوحة المؤشرات</option>
+              <option value="FRI">وحدة تعاميم يوم الجمعة</option>
+              <option value="BILLS">وحدة فواتير خدمات المساجد</option>
+              <option value="REPTS">وحدة التقارير</option>
+            </select>
+          </div>
+
+          <div class="field" id="fld-pri">
+            <label for="f_pri">الأولوية</label>
+            <select id="f_pri">
+              <option value="" selected disabled>اختر الأولوية (اختياري)</option>
+              <option value="H" data-label="عاجل">عاجل</option>
+              <option value="M" data-label="متوسط">متوسط</option>
+              <option value="L" data-label="منخفض">منخفض</option>
+            </select>
+            <small id="pri-hint">“عاجل” عند التعطّل الكلي أو عدد كبير متأثر.</small>
+          </div>
+
+          <div class="field" id="fld-impact">
+            <label for="f_impact">التأثير</label>
+            <select id="f_impact">
+              <option value="" selected disabled>اختر التأثير (اختياري)</option>
+              <option value="ALL_SERVICE">عطل كامل في الخدمة</option>
+              <option value="PART_SERVICE">عطل في إحدى الخدمات</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- الوصف / وقت المشكلة / الأرقام التسلسلية -->
+        <div class="field" id="fld-problem">
+          <label for="f_problem">وصف المشكلة *</label>
+          <textarea id="f_problem" placeholder="اشرح بإيجاز: ماذا حاولت؟ ماذا ظهَر لك؟ اذكر الشاشة/الصفحة إن وُجد."></textarea>
+        </div>
+
+        <div class="row cols-2" id="blk-time-branch">
+          <div class="field" id="fld-time">
+            <label for="f_time">وقت المشكلة *</label>
+            <select id="f_time">
+              <option value="" selected disabled>اختر وقت المشكلة</option>
+              <option value="PRAYER">أثناء وقت الصلاة</option>
+              <option value="OTHER">وقت آخر</option>
+            </select>
+          </div>
+
+          <!-- الأرقام (VIS/MSJ) -->
+          <div class="field" id="fld-branch" style="display:none">
+            <label id="branch-label">الرقم التسلسلي للزيارة *</label>
+
+            <div id="branches">
+              <div class="branch-item">
+                <input class="branch-input" type="text" inputmode="latin"
+                       placeholder="مثال: RUH0100003956-V24">
+                <span class="status-badge"></span>
+              </div>
+            </div>
+
+            <button type="button" id="btn-branch-add" class="btn link" style="align-self:flex-start;margin-top:6px">+ إضافة رقم</button>
+            <small id="branch-hint" class="hint">حقل إلزامي — يمكنك إضافة أكثر من رقم عند الحاجة.</small>
+          </div>
+        </div>
+
+        <!-- الجهاز / رسالة الخطأ -->
+        <div class="row cols-3" id="blk-device">
+          <div class="field">
+            <label for="f_device">نوع الجهاز *</label>
+            <select id="f_device">
+              <option value="" selected disabled>اختر نوع الجهاز</option>
+              <option value="IPHONE">آيفون (iOS)</option>
+              <option value="SAMSUNG">سامسونج (أندرويد)</option>
+              <option value="HUAWEI">هواوي (أندرويد)</option>
+              <option value="HONOR">هونر (أندرويد)</option>
+              <option value="XIAOMI">شاومي (أندرويد)</option>
+              <option value="OTHER">جهاز آخر</option>
+            </select>
+          </div>
+          <div class="field" id="fld-error">
+            <label for="f_error">رسالة الخطأ *</label>
+            <input id="f_error" type="text" placeholder='انقل نص الرسالة أو الكود (مثال: "ERR-408")'>
+          </div>
+          <!-- خانة ثالثة فارغة بتخطيط الشبكة -->
+        </div>
+
+        <!-- إدارة المنسوبين (EMP) -->
+        <div class="row cols-2" id="blk-emp" style="display:none">
+          <div class="field" style="grid-column:1 / -1">
+            <label>منسوب محدد (اختياري)</label>
+            <div id="emp-members">
+              <div class="emp-item">
+                <input class="emp-name" type="text" placeholder="اسم المنسوب (اختياري)">
+                <select class="emp-role">
+                  <option value="" selected>تصنيف المنسوب (اختياري)</option>
+                  <option value="IMAM">إمام</option>
+                  <option value="MUATHIN">مؤذن</option>
+                  <option value="KHATEEB">خطيب</option>
+                  <option value="KHATEEB_EXT">خطيب متعاون</option>
+                  <option value="SERVANT">خادم</option>
+                </select>
+
+                <div class="emp-birth-single">
+                  <input class="emp-birth-display" type="text"
+                    placeholder="اختر من التقويم (ميلادي) أو اكتب هجريًا بصيغة 08/11/1379"
+                    readonly>
+                  <input class="emp-birth-picker" type="date">
+                </div>
+
+                <input class="emp-nid" type="tel" inputmode="numeric" maxlength="10" placeholder="رقم هوية المنسوب (اختياري)">
+                <span class="status-badge"></span>
+              </div>
+            </div>
+            <button type="button" id="btn-emp-add" class="btn link" style="align-self:flex-start;margin-top:6px">+ إضافة حقل آخر إذا كان يوجد منسوب آخر</button>
+            <small>اختياري: إذا كانت الحالة تخص منسوبًا معينًا، أضف بياناته (الاسم، التصنيف، تاريخ الميلاد، رقم الهوية).</small>
+          </div>
+        </div>
+
+        <!-- استعادة كلمة المرور (PWD) -->
+        <div class="row cols-2" id="blk-pwd" style="display:none">
+          <div class="field" style="grid-column:1 / -1">
+            <small>سيتم تعيين كلمة مؤقتة بواسطة فريق الدعم التقني. بعد تسجيل الدخول فعِّل المصادقة بالسمات الحيوية من القائمة ☰ ← الإعدادات.</small>
+          </div>
+        </div>
+
+        <!-- توثيق جهاز جوال جديد (DEV) — بدون حقل كود التفعيل -->
+        <div class="row cols-2" id="blk-devreg" style="display:none">
+          <div class="field" style="grid-column:1 / -1">
+            <label for="f_deviceid">معرّف الجهاز *</label>
+            <input id="f_deviceid" type="text" placeholder="مثال: 71D7E2E2-5EAC-47F5-86CF-FFCA408F5A3A">
+            <small>انسخه من التطبيق — يقبل الشرطات. يجب أن يحتوي على <strong>32</strong> محرفًا ست عشريًا (A–F, 0–9) بعد الاستبعاد.</small>
+          </div>
+        </div>
+
+        <!-- الأزرار -->
+        <div class="actions">
+          <button type="button" id="btn-wa" class="btn primary">
+            إنشاء تذكرة
+          </button>
+        </div>
+
+        <!-- المعاينة + زر نسخ التذكرة -->
+        <div class="preview">
+          <details open>
+            <summary class="preview-header">
+              <span class="preview-title">معاينة التذكرة</span>
+              <!-- ===== زر نسخ التذكرة بأيقونة بوكسين صغار ===== -->
+              <button type="button"
+                      id="btn-copy-ticket"
+                      class="btn-copy-ticket"
+                      aria-label="نسخ التذكرة">
+                <span class="copy-ico" aria-hidden="true">
+                  <span class="copy-ico-box back"></span>
+                  <span class="copy-ico-box front"></span>
+                </span>
+                <span class="copy-label">نسخ التذكرة</span>
+              </button>
+            </summary>
+            <pre id="msg-preview" dir="rtl"></pre>
+          </details>
+          <small id="help-hint">
+            في الأعطال التقنية: الرجاء ارفاق الصورة او فيديو داخل واتساب قبل انشاء التذكرة.
+          </small>
+        </div>
+
+      </form>
+
+      <!-- نافذة التأكيد (Modal) -->
+      <div id="send-confirm" class="modal-overlay" role="dialog" aria-modal="true">
+        <div class="modal">
+          <h3>تأكيد الإرسال</h3>
+          <div class="modal-body" id="send-confirm-body"></div>
+          <div class="modal-actions">
+            <button type="button" class="btn primary" id="send-confirm-ok">إرسال عبر واتساب</button>
+            <button type="button" class="btn link" id="send-confirm-cancel">إغلاق</button>
+          </div>
+        </div>
+      </div>
+      <!-- ***** نهاية HTML للقالب ***** -->
+
+    </div>
+
+    <!-- زر إغلاق النموذج -->
+    <button id="close-form" class="btn-primary edge-close" type="button" hidden>
+      إغلاق النموذج
+    </button>
+
+  </section>
+</section>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+  
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      حقوق النشر محفوظه © 2025
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": ["navigation.sections", "navigation.indexes"], "search": "../assets/javascripts/workers/search.973d3a69.min.js", "tags": null, "translations": {"clipboard.copied": "\u062a\u0645 \u0627\u0644\u0646\u0633\u062e \u0627\u0644\u0649 \u0627\u0644\u062d\u0627\u0641\u0638\u0629", "clipboard.copy": "\u0646\u0633\u062e \u0625\u0644\u0649 \u0627\u0644\u062d\u0627\u0641\u0638\u0629", "search.result.more.one": "\u0623\u0643\u062b\u0631 \u0645\u0646 1 \u0641\u064a \u0647\u0630\u0647 \u0627\u0644\u0635\u0641\u062d\u0629", "search.result.more.other": "\u0623\u0643\u062b\u0631 \u0645\u0646 # \u0641\u064a \u0647\u0630\u0647 \u0627\u0644\u0635\u0641\u062d\u0629", "search.result.none": "\u0644\u0627 \u062a\u0648\u062c\u062f \u0646\u062a\u0627\u0626\u062c", "search.result.one": "\u0646\u062a\u0627\u0626\u062c \u0627\u0644\u0628\u062d\u062b \u0645\u0633\u062a\u0646\u062f \u0648\u0627\u062d\u062f", "search.result.other": "\u0646\u062a\u0627\u0626\u062c \u0627\u0644\u0628\u062d\u062b # \u0645\u0633\u062a\u0646\u062f\u0627\u062a", "search.result.placeholder": "\u0627\u0643\u062a\u0628 \u0644\u0628\u062f\u0621 \u0627\u0644\u0628\u062d\u062b", "search.result.term.missing": "\u0645\u0641\u0642\u0648\u062f", "select.version": "\u0625\u062e\u062a\u0631 \u0627\u0644\u0625\u0635\u062f\u0627\u0631"}, "version": "3.0.0"}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.f55a23d4.min.js"></script>
+      
+        <script src="../js/anti_screenshot.js"></script>
+      
+        <script src="../js/nav-guard.js"></script>
+      
+        <script src="../js/chatbot-shim.js"></script>
+      
+        <script src="../chatbot/bundle-core.js"></script>
+      
+        <script src="../chatbot/bundle-mosques.js"></script>
+      
+        <script src="../chatbot/bundle-assets.js"></script>
+      
+        <script src="../chatbot/bundle-maintenance.js"></script>
+      
+        <script src="../chatbot/bundle-employees.js"></script>
+      
+        <script src="../chatbot/bundle-visits.js"></script>
+      
+        <script src="../js/chatbot.js"></script>
+      
+        <script src="../js/chatbot-fab.js"></script>
+      
+        <script src="../js/bootstrap-chatbot.js"></script>
+      
+        <script src="../js/hero-glue.js"></script>
+      
+        <script src="../js/footer-legal.js"></script>
+      
+        <script src="../js/last-updated-fab.js"></script>
+      
+        <script src="../js/section-pager.js"></script>
+      
+        <script src="../js/header-datetime.js"></script>
+      
+        <script src="../js/page-titles.js"></script>
+      
+        <script src="../js/assets-page-class.js"></script>
+      
+        <script src="../js/video-fixes.js"></script>
+      
+        <script src="../js/support-ticket.js"></script>
+      
+        <script src="../js/faq.js"></script>
+      
+    
+  </body>
+</html>

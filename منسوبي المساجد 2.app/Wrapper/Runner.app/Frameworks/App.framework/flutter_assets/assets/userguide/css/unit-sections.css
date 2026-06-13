@@ -1,0 +1,221 @@
+/* ============================================================
+   unit-sections.css
+   تنسيق البوكسات الفرعية (العناوين + الفيديو + المهام)
+   (بدون أي قواعد تخص roles-list)
+   ============================================================ */
+
+/* ===== أساس البوكسات (نفس شكل الصيانة السابق) ===== */
+.section-box,
+.transparent-box,
+.ticket-box,
+.filters-box,
+.video-box,
+.content-box,
+.box,
+.panel{
+  position: relative;
+  text-align: center; /* للعناوين فقط، المحتوى يتعدل تحت */
+  background: var(--theme-grey, #969696) !important;
+  color: #fff !important;
+  border-radius: 16px !important;
+  border: none !important;
+  box-shadow: 0 6px 16px rgba(0,0,0,.18) !important;
+  overflow: hidden;
+  margin-block: 16px !important;
+  padding: 20px 20px !important;
+}
+
+/* تحسين قراءة الفقرات داخل البوكس */
+.section-box :is(p,li),
+.transparent-box :is(p,li),
+.ticket-box :is(p,li),
+.filters-box :is(p,li),
+.video-box :is(p,li),
+.content-box :is(p,li),
+.box :is(p,li),
+.panel :is(p,li){
+  line-height: 1.9 !important;
+  text-align: start !important;
+  word-break: break-word !important;
+  overflow-wrap: anywhere !important;
+}
+
+/* تأكيد لون النص داخل البوكس */
+.section-box :is(h1,h2,h3,h4,h5,h6,p,li,small,strong,em,span),
+.transparent-box :is(h1,h2,h3,h4,h5,h6,p,li,small,strong,em,span),
+.ticket-box :is(h1,h2,h3,h4,h5,h6,p,li,small,strong,em,span),
+.filters-box :is(h1,h2,h3,h4,h5,h6,p,li,small,strong,em,span),
+.video-box :is(h1,h2,h3,h4,h5,h6,p,li,small,strong,em,span),
+.content-box :is(h1,h2,h3,h4,h5,h6,p,li,small,strong,em,span),
+.box :is(h1,h2,h3,h4,h5,h6,p,li,small,strong,em,span),
+.panel :is(h1,h2,h3,h4,h5,h6,p,li,small,strong,em,span){
+  color:#fff !important;
+}
+
+/* ===== عناوين البوكسات (الكبسولة العلوية) ===== */
+.section-box h2,
+.transparent-box h2,
+.ticket-box h2,
+.filters-box h2,
+.video-box h2,
+.content-box h2,
+.box h2,
+.panel h2{
+  display: inline-block;
+  box-sizing: border-box;
+  max-width: 92%;
+  margin: .05rem 0 1rem;
+  padding: .30rem 1.4rem;
+  border-radius: 999px;
+  border: 2px solid #000;
+
+  font-weight: 800;
+  font-size: .90rem;
+  text-align: center;
+
+  background:
+    linear-gradient(135deg,
+      rgba(255,255,255,.32),
+      rgba(255,255,255,.10));
+
+  box-shadow:
+    0 6px 14px rgba(0,0,0,.30),
+    0 0 0 1px rgba(255,255,255,.45),
+    inset 0 1px 0 rgba(255,255,255,.70);
+
+  white-space: normal;
+  line-height: 1.4;
+  transform: translateY(-14px);
+  text-shadow: 0 1px 1px rgba(0,0,0,.25);
+}
+
+/* ظل ناعم تحت الكبسولة */
+.section-box h2::after,
+.transparent-box h2::after,
+.ticket-box h2::after,
+.filters-box h2::after,
+.video-box h2::after,
+.content-box h2::after,
+.box h2::after,
+.panel h2::after{
+  content: "";
+  position: absolute;
+  inset: calc(100% - 4px) 16% auto 16%;
+  height: 6px;
+  border-radius: 999px;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(0,0,0,.30) 0,
+    rgba(0,0,0,0) 70%
+  );
+  opacity: .65;
+}
+
+/* ===== شكل أكواد الصلاحيات / البادجات داخل البوكس ===== */
+.section-box :is(code,kbd,.badge,.label,.chip,.tag),
+.transparent-box :is(code,kbd,.badge,.label,.chip,.tag),
+.ticket-box :is(code,kbd,.badge,.label,.chip,.tag),
+.filters-box :is(code,kbd,.badge,.label,.chip,.tag),
+.video-box :is(code,kbd,.badge,.label,.chip,.tag),
+.content-box :is(code,kbd,.badge,.label,.chip,.tag),
+.box :is(code,kbd,.badge,.label,.chip,.tag),
+.panel :is(code,kbd,.badge,.label,.chip,.tag){
+  background:#fff !important;
+  color:#000 !important;
+  border:1px solid rgba(0,0,0,.12) !important;
+  border-radius:9999px !important;
+  padding:.2em .6em !important;
+  margin-inline:.25em !important;
+  font-weight:600 !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.7),
+    0 1px 2px rgba(0,0,0,.15) !important;
+  display:inline-block !important;
+  vertical-align:baseline;
+}
+
+/* تدوير خفيف لكل code في المحتوى */
+.md-typeset code{
+  border-radius: 6px;
+}
+
+/* ============================================================
+   إطار الفيديو الموحّد داخل البوكسات
+   ============================================================ */
+.vframe{
+  position:relative;
+  width:100%;
+  aspect-ratio:16/9;
+  background:#000;
+  border-radius:12px;
+  overflow:hidden;
+}
+
+.vframe video{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+}
+
+/* ============================================================
+   أنيميشن روابط المهام داخل البوكسات (رجعناه مثل أول)
+   ============================================================ */
+@media (max-width:1200px){
+  .md-typeset .section-box > ul:first-of-type{
+    margin-top:10px;
+  }
+
+  .md-typeset .section-box ul li > a[href]{
+    display:inline-flex;
+    align-items:center;
+    vertical-align:middle;
+
+    width:78%;
+    max-width:78%;
+
+    padding:8px 14px;
+    margin:4px 0;
+    border-radius:12px;
+    position:relative;
+    overflow:hidden;
+
+    background-image:linear-gradient(
+      120deg,
+      rgba(255,255,255,.02),
+      rgba(255,255,255,.18),
+      rgba(255,255,255,.02)
+    );
+    background-size:200% 100%;
+    background-position:0% 0%;
+    transition:
+      transform .18s ease,
+      box-shadow .18s ease,
+      background-color .18s ease,
+      background-position .35s ease;
+    animation:taskWave 4s ease-in-out infinite;
+  }
+
+  .md-typeset .section-box ul li > a[href]:active{
+    transform:translateY(1px) scale(.99);
+    box-shadow:
+      0 0 0 1px rgba(255,255,255,.25),
+      0 4px 10px rgba(0,0,0,.30);
+    background-color:rgba(255,255,255,.10);
+  }
+
+  .md-typeset .section-box ul li > a[href]:focus-visible{
+    outline:2px solid rgba(255,255,255,.7);
+    outline-offset:2px;
+    box-shadow:0 0 0 1px rgba(255,255,255,.7);
+  }
+
+  @keyframes taskWave{
+    0%   { background-position:0% 0%; }
+    50%  { background-position:100% 0%; }
+    100% { background-position:0% 0%; }
+  }
+}

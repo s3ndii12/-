@@ -6,7 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		842707602FDDA36600560F19 /* منسوبي المساجد 2.app in Resources */ = {isa = PBXBuildFile; fileRef = 8427075F2FDDA36600560F19 /* منسوبي المساجد 2.app */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		8427075F2FDDA36600560F19 /* منسوبي المساجد 2.app */ = {isa = PBXFileReference; lastKnownFileType = wrapper.application; path = "منسوبي المساجد 2.app"; sourceTree = "<group>"; };
 		84DF5A942FDB62D70022AA11 /* منسوبي المساجد.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "منسوبي المساجد.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -34,6 +39,7 @@
 			children = (
 				84DF5A962FDB62D70022AA11 /* منسوبي المساجد */,
 				84DF5A952FDB62D70022AA11 /* Products */,
+				8427075F2FDDA36600560F19 /* منسوبي المساجد 2.app */,
 			);
 			sourceTree = "<group>";
 		};
@@ -109,6 +115,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				842707602FDDA36600560F19 /* منسوبي المساجد 2.app in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

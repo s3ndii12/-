@@ -1,0 +1,217 @@
+/* ============================================================
+   timeline.css
+   تايم لاين + المشاركون في الإجراء (مشترك لكل الوحدات)
+   ============================================================ */
+
+
+/* ============================================================
+   1) المشاركون في الإجراء (roles-list) — تثبيت نهائي
+   المطلوب:
+   - الكود (الصلاحية) أول شيء (يمين)
+   - المسمى يبدأ بعده (يسار) بدون تداخل
+   - يدعم وجود <strong> حوالين النص + الكود (قبل ما تشيله أنت)
+   ============================================================ */
+
+.md-typeset .roles-list{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.md-typeset .roles-list li{
+  margin: 0.55rem 0 !important;
+  padding: 0 !important;
+  text-align: start !important;
+  line-height: 1.85 !important;
+}
+
+/* Grid ذكي بدون تعديل الماركداون */
+@supports (display: contents){
+  .md-typeset .roles-list li{
+    display: grid !important;
+    grid-template-columns: auto minmax(0, 1fr); /* الكود | النص */
+    column-gap: 0.85rem;
+    align-items: start;
+    direction: rtl !important; /* يثبت الاتجاه داخل البوكس */
+  }
+
+  /* نفك الـ wrapper */
+  .md-typeset .roles-list li .role-label{
+    display: contents !important;
+  }
+
+  /* مهم جدًا: لو الكود داخل strong نخليه ينفك */
+  .md-typeset .roles-list li .role-label > strong{
+    display: contents !important;
+  }
+
+  /* كبسولة الكود = عمود 1 (يمين) */
+  .md-typeset .roles-list li code{
+    grid-column: 1;
+    justify-self: start;      /* start في RTL = يمين */
+    align-self: start;
+
+    min-width: 4.8rem;
+    text-align: center;
+
+    direction: ltr;
+    unicode-bidi: plaintext;
+    white-space: nowrap;
+    line-height: 1.2;
+
+    /* لو صار أكثر من كود في نفس السطر: ينزلون تحت بعض */
+    display: block !important;
+    margin: 0 0 0.35rem 0 !important;
+  }
+  .md-typeset .roles-list li code + code{
+    margin-top: 0.35rem !important;
+  }
+
+  /* أي شيء غير الكود (النص) = عمود 2 (بعد الكود) */
+  .md-typeset .roles-list li > :not(code){
+    grid-column: 2;
+    grid-row: 1 / span 99; /* يخليه ثابت حتى لو تعددت الأكواد */
+    align-self: start;
+  }
+}
+
+/* Fallback نادر لو ما يدعم display:contents */
+@supports not (display: contents){
+  .md-typeset .roles-list li{
+    direction: rtl !important;
+    position: relative;
+  }
+  .md-typeset .roles-list li code{
+    float: right;
+    clear: right;
+    min-width: 4.8rem;
+    text-align: center;
+    margin: 0 0 0.35rem 0.75rem !important;
+    direction: ltr;
+    unicode-bidi: plaintext;
+    white-space: nowrap;
+    line-height: 1.2;
+    display: block;
+  }
+}
+
+
+/* ============================================================
+   2) تايم لاين تسلسل الإجراء
+   ============================================================ */
+
+.md-typeset .timeline{
+  --tl-x: -6px; /* نفس ضبطك */
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.md-typeset .timeline__item{
+  position: relative;
+  padding-right: 0.5rem;
+  margin: 0.5rem 0;
+  list-style: none;
+}
+
+.md-typeset .timeline__item::marker{
+  content: "";
+}
+
+/* ساعة الرمل */
+.md-typeset .timeline__item::before{
+  content: "\23F3\FE0E";
+  position: absolute;
+  top: 0.35rem;
+  right: calc(var(--tl-x) - 7px);
+  width: 14px;
+  height: 14px;
+  background: transparent;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  color: #000000;
+  text-shadow:
+    -0.04em 0    #ffffff,
+     0.04em 0    #ffffff,
+     0   -0.04em #ffffff,
+     0    0.04em #ffffff;
+}
+
+/* ✅ رجّعنا اللاين العمودي مثل ما كان */
+.md-typeset .timeline__item::after{
+  content: "";
+  position: absolute;
+  right: calc(var(--tl-x) - 1px); /* 1px = نصف عرض الخط (2px) */
+  top: -0.6rem;
+  bottom: -0.6rem;
+  width: 2px;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+/* أول عنصر */
+.md-typeset .timeline__item:first-child::after{
+  top: 0.6rem;
+}
+
+/* آخر عنصر */
+.md-typeset .timeline__item:last-child::after{
+  top: -0.6rem;
+  bottom: auto;
+  height: 1.4rem;
+}
+
+/* آخر نقطة: دائرة + صح */
+.md-typeset .timeline__item--final::before{
+  content: "✓";
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  border: 2px solid #ffffff;
+  background: #ffffff;
+  font-size: 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000000;
+}
+
+/* label: كود | نص */
+.md-typeset .timeline__label{
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 0.85rem;
+  align-items: flex-start;
+  font-size: 0.9rem;
+  white-space: normal;
+  direction: rtl;
+}
+
+/* كبسولة كود التايم لاين — تخليها أنحف/أطول نفس المشاركون */
+.md-typeset .timeline__code{
+  grid-column: 1;
+
+  min-width: 4.8rem;
+  text-align: center;
+
+  direction: ltr;
+  unicode-bidi: plaintext;
+  white-space: nowrap;
+
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+
+  border-radius: 9999px !important;
+  padding: .20em .70em !important;
+  font-weight: 700 !important;
+}
+
+.md-typeset .timeline__role{
+  grid-column: 2;
+  font-weight: 600;
+}

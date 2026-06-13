@@ -1,0 +1,584 @@
+:root{
+  --support-gray:#e5e5e5;
+  --brand-green:#1d6d5a;
+  --ring-green:#1d6d5a;
+  --ring-red:#dc2626;
+  --card-white:#ffffff;
+  --ink:#0f172a;
+  --muted:#6b7280;
+  --shadow:0 10px 24px rgba(0,0,0,.10);
+  --radius:16px;
+
+  --support-top:0px;
+  --support-bot:0px;
+
+  /* easing للأنيميشن */
+  --ease-out-3: cubic-bezier(.2,.7,0,1);
+}
+
+/* منع أي سحب أفقي بسبب 100vw (مطبق فقط على صفحة الدعم) */
+html:has(.support-page) body{
+  overflow-x: clip;
+}
+
+.support-bleed-bg{
+  position:fixed;
+  inset: var(--support-top) 0 var(--support-bot) 0;
+  background:var(--support-gray);
+  z-index:0;
+  pointer-events:none;
+}
+
+.support-bleed{
+  position:relative;
+  z-index:1;
+
+  left:50%;
+  right:50%;
+  margin-left:-50vw;
+  margin-right:-50vw;
+
+  width:100vw;
+  padding:16px 0 24px;
+
+  /* زيادة أمان ضد overflow على بعض الأجهزة */
+  overflow-x: clip;
+}
+.support-bleed > *{
+  max-width:980px;
+  margin-inline:auto;
+}
+
+#ticket-box.card{
+  background:var(--card-white);
+  color:var(--ink);
+  border:1px solid rgba(0,0,0,.06);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  padding:20px 20px;
+  margin-block:10px 18px;
+  position:relative;
+}
+
+#ticket-box .box-head{ margin-bottom:12px; text-align:center; }
+#ticket-box .title{
+  margin:0 0 8px;
+  font-size:clamp(24px,4.2vw,36px);
+  line-height:1.2;
+  color:var(--ink);
+  font-weight:800;
+}
+#ticket-box .welcome{
+  margin:0 0 10px;
+  font-size:clamp(14px,2.2vw,17px);
+  color:#111827;
+  opacity:.95;
+}
+
+.support-clock{
+  display:grid;
+  grid-auto-flow: row;
+  place-items: center;
+  row-gap: 10px;
+  text-align:center;
+  margin:8px 0 12px;
+}
+.support-clock .clock{ margin-inline:auto; }
+.clock-info{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  align-items:center;
+  text-align:center;
+}
+
+.clock{
+  position:relative;
+  width:190px;
+  aspect-ratio:1;
+  --num-r:72px;
+}
+.clock .ring{
+  position:absolute;
+  inset:0;
+  border-radius:50%;
+  transform: rotate(-90deg);
+}
+.clock .dial{
+  position:absolute;
+  inset:8px;
+  border-radius:50%;
+  background: radial-gradient(circle at 50% 50%, #fff 60%, #f6f6f6 60%);
+  border:1px solid rgba(0,0,0,.08);
+  box-shadow: inset 0 2px 6px rgba(0,0,0,.06);
+}
+
+/* الأرقام */
+.nums{ position:absolute; inset:0; }
+.num{
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform:
+    translate(-50%,-50%)
+    rotate(calc(var(--i)*30deg - 90deg))
+    translateX(var(--num-r))
+    rotate(calc(90deg - var(--i)*30deg));
+  font-size:14px;
+  font-weight:700;
+  color:#111827;
+  user-select:none;
+  text-rendering: optimizeLegibility;
+}
+
+/* العقارب */
+.hand{
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform-origin: 0% 50%;
+}
+.hand.hour{
+  width:28%;
+  height:3px;
+  background:#111827;
+  border-radius:2px;
+  transform:rotate(-90deg);
+}
+.hand.minute{
+  width:38%;
+  height:2px;
+  background:#111827;
+  opacity:.95;
+  border-radius:2px;
+  transform:rotate(-90deg);
+}
+.hand.second{
+  width:42%;
+  height:1.6px;
+  background:#ef4444;
+  opacity:.9;
+  transform:rotate(-90deg);
+}
+.center-cap{
+  position:absolute;
+  width:10px;
+  height:10px;
+  border-radius:50%;
+  background:#111827;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  box-shadow:0 0 0 2px #fff, 0 0 0 3px rgba(0,0,0,.08);
+}
+
+/* النص المخصص تحت الساعة */
+.helper-notes{
+  max-width:720px;
+  margin:8px auto 12px;
+  padding:10px 12px;
+  background:#f9fafb;
+  border:1px solid rgba(0,0,0,.06);
+  border-radius:12px;
+  color:#334155;
+  font-size:14px;
+  line-height:1.8;
+  text-align:center;
+}
+
+/* زر فتح النموذج (مُدمج بدل التكرار) */
+.preform{
+  display:flex;
+  justify-content:center;
+  width:max-content;
+  margin:10px auto 6px;
+
+  background: rgba(29,109,90,.08);
+  border:1px solid rgba(29,109,90,.25);
+  border-radius:14px;
+  padding:8px;
+  box-shadow:0 6px 14px rgba(29,109,90,.12);
+}
+
+.form-panel[hidden]{ display:none !important; }
+
+.edge-close{
+  position:absolute;
+  left:50%;
+  transform:translateX(-50%);
+  bottom:-16px;
+  z-index:2;
+  box-shadow:0 8px 18px rgba(0,0,0,.12);
+  padding-inline:16px;
+}
+
+/* شارات */
+.now{ font-size:14px; color:#334155; }
+.status-line .badge{ margin-top:2px; }
+.badge{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  background:#f6f8f7;
+  color:#0f172a;
+  border:1px solid rgba(29,109,90,.20);
+  padding:6px 10px;
+  border-radius:999px;
+  font-size:13px;
+  white-space:nowrap;
+}
+.badge.status{ position:relative; padding-inline-start:26px; }
+.badge.status::before{
+  content:"";
+  position:absolute;
+  inset-inline-start:8px;
+  top:50%;
+  transform:translateY(-50%);
+  width:8px;
+  height:8px;
+  border-radius:50%;
+  background:#22c55e;
+}
+.badge.offline{
+  border-color: rgba(220,38,38,.25);
+  color:#7f1d1d;
+  background:#fef2f2;
+}
+.badge.offline::before{ background:#dc2626; }
+
+/* دعم online بشكل صريح (JS يضيفه) */
+.badge.online{
+  border-color: rgba(34,197,94,.25);
+  background:#f0fdf4;
+}
+
+/* هدر/فوتر للصفحة هذه فقط */
+html:has(.support-page) .md-header{
+  border-bottom: 3px solid var(--brand-green) !important;
+}
+html:has(.support-page) .md-footer{
+  border-top: 3px solid var(--brand-green) !important;
+}
+
+/* نموذج */
+#ticket-box .row{ display:grid; gap:12px; }
+#ticket-box .row.cols-2{ grid-template-columns:1fr 1fr; }
+#ticket-box .row.cols-3{ grid-template-columns:1fr 1fr 1fr; }
+@media (max-width: 860px){
+  #ticket-box .row.cols-2,
+  #ticket-box .row.cols-3{ grid-template-columns:1fr; }
+}
+
+#ticket-box .field{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  position:relative;
+}
+#ticket-box label{ font-size:14px; color:#334155; }
+
+#ticket-box input,
+#ticket-box select,
+#ticket-box textarea{
+  background:#fff;
+  border:1px solid rgba(0,0,0,.12);
+  border-radius:10px;
+  padding:10px 12px;
+  font:inherit;
+  color:#0f172a;
+  width:100%;
+}
+#ticket-box textarea{
+  min-height:96px;
+  resize:vertical;
+}
+
+#ticket-box .ok{
+  border-color:#2e7d32 !important;
+  box-shadow:0 0 0 3px rgba(46,125,50,.15) inset;
+}
+#ticket-box .err{
+  border-color:#e53935 !important;
+  box-shadow:0 0 0 3px rgba(229,57,53,.12) inset;
+}
+
+/* فروع */
+#ticket-box #branches .branch-item{ position:relative; }
+#ticket-box #branches .branch-item + .branch-item{ margin-top:8px; }
+#ticket-box .status-badge{
+  position:absolute;
+  inset-inline-end:12px;
+  top:50%;
+  transform:translateY(-50%);
+  font-weight:700;
+}
+#ticket-box .status-badge.ok{ color:#2e7d32; }
+#ticket-box .status-badge.err{ color:#e53935; }
+
+/* EMP */
+#ticket-box .emp-item{
+  position:relative;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:12px;
+  padding:6px 0;
+}
+#ticket-box .emp-item + .emp-item{
+  margin-top:12px;
+  padding-top:12px;
+  border-top:1px dashed rgba(0,0,0,.12);
+}
+@media (min-width:860px){
+  #ticket-box .emp-item{
+    grid-template-columns:1.2fr 1fr 1.6fr 1fr;
+  }
+}
+#ticket-box .emp-birth-single{ position:relative; }
+#ticket-box .emp-birth-display{ width:100%; cursor:pointer; }
+#ticket-box .emp-birth-picker{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  opacity:0;
+  cursor:pointer;
+}
+
+/* أزرار عامة */
+#ticket-box .actions{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  align-items:center;
+}
+#ticket-box .btn{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  justify-content:center;
+  text-decoration:none;
+  cursor:pointer;
+  user-select:none;
+  background:#ffffff;
+  border:1px solid rgba(0,0,0,.16);
+  padding:.65rem 1rem;
+  border-radius:12px;
+  color:#0f172a;
+}
+#ticket-box .btn:hover{ background:#f4f4f4; }
+#ticket-box .btn[disabled]{ opacity:.55; cursor:not-allowed; }
+#ticket-box .btn.primary{
+  background:#1d6d5a;
+  border-color:#1d6d5a;
+  color:#fff;
+}
+#ticket-box .btn.link{
+  background:transparent;
+  border-style:dashed;
+  padding:.45rem .8rem;
+  color:#0f172a;
+}
+
+/* المعاينة */
+#ticket-box .preview details{ margin-top:6px; }
+#ticket-box .preview pre{
+  white-space:pre-wrap;
+  overflow:auto;
+  border-radius:10px;
+  padding:10px 12px;
+  background:#ffffff;
+  border:1px solid rgba(0,0,0,.12);
+  color:#111 !important;
+
+  /* منع تحديد/نسخ المعاينة */
+  -webkit-user-select:none;
+  user-select:none;
+}
+
+/* هيدر المعاينة + زر نسخ التذكرة */
+#ticket-box .preview-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  cursor:pointer;
+}
+#ticket-box .preview-title{ font-weight:600; }
+#ticket-box .btn-copy-ticket{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  font-size:13px;
+  padding:4px 10px;
+  border-radius:999px;
+  border:1px solid rgba(0,0,0,.16);
+  background:#f9fafb;
+  cursor:pointer;
+}
+
+/* أيقونة البوكسين لزر نسخ التذكرة */
+#ticket-box .btn-copy-ticket .copy-ico{
+  position:relative;
+  width:16px;
+  height:16px;
+  flex:0 0 auto;
+}
+#ticket-box .btn-copy-ticket .copy-ico-box{
+  position:absolute;
+  inset:0;
+  border-radius:3px;
+  border:1.4px solid rgba(15,23,42,.92);
+  background:#ffffff;
+  box-shadow:0 1px 2px rgba(15,23,42,.18);
+}
+#ticket-box .btn-copy-ticket .copy-ico-box.back{
+  transform:translate(-2px,-2px);
+  opacity:.75;
+}
+#ticket-box .btn-copy-ticket .copy-ico-box.front{
+  transform:translate(2px,2px);
+}
+#ticket-box .btn-copy-ticket .copy-label,
+#ticket-box .btn-copy-ticket span{ font-size:12px; }
+
+/* المودال */
+#ticket-box .modal-overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.45);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  z-index:9999;
+}
+#ticket-box .modal{
+  background:#ffffff;
+  border:1px solid rgba(0,0,0,.14);
+  border-radius:14px;
+  padding:16px;
+  width:min(560px,92%);
+}
+#ticket-box .modal h3{
+  margin:0 0 10px;
+  color:#111 !important;
+}
+#ticket-box .modal .modal-body{
+  white-space:pre-wrap;
+  color:#111 !important;
+}
+#ticket-box .modal .modal-actions{
+  display:flex;
+  gap:8px;
+  margin-top:14px;
+  flex-wrap:wrap;
+}
+
+@media (max-width: 720px){
+  .clock{ width:160px; --num-r:60px; }
+}
+
+/* أنيميشن */
+html:has(.support-page) #ticket-box.card{
+  animation: elevateIn .6s var(--ease-out-3) .05s both;
+}
+html:has(.support-page) .helper-notes{
+  animation: fadeUp .5s var(--ease-out-3) .2s both;
+}
+@keyframes elevateIn{
+  from{opacity:0;transform:translateY(10px)}
+  to{opacity:1;transform:none}
+}
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(6px)}
+  to{opacity:1;transform:none}
+}
+html:has(.support-page) .form-panel:not([hidden]){
+  animation: panelIn .35s var(--ease-out-3) both;
+}
+@keyframes panelIn{
+  from{opacity:0;transform:translateY(8px) scale(.985)}
+  to{opacity:1;transform:none}
+}
+html:has(.support-page) #close-form:not([hidden]){
+  animation: edgePop .35s var(--ease-out-3) both;
+}
+@keyframes edgePop{
+  from{transform:translate(-50%,6px);opacity:0}
+  to{transform:translate(-50%,0);opacity:1}
+}
+
+html:has(.support-page) .clock .ring::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:50%;
+  pointer-events:none;
+  mix-blend-mode:multiply;
+  opacity:.55;
+  background:conic-gradient(
+    from 0deg at 50% 50%,
+    rgba(29,109,90,0) 0 78%,
+    rgba(29,109,90,.12) 88%,
+    rgba(29,109,90,0) 100%
+  );
+  animation:sweep 24s linear infinite;
+}
+@keyframes sweep{
+  from{transform:rotate(0)} to{transform:rotate(360deg)}
+}
+
+html:has(.support-page) .hand.second{ transition: transform .08s linear; }
+html:has(.support-page) .hand.minute{ transition: transform .25s var(--ease-out-3); }
+html:has(.support-page) .hand.hour{ transition: transform .30s var(--ease-out-3); }
+
+html:has(.support-page) .badge.status.online{
+  animation: onlineGlow 4s ease-in-out infinite;
+}
+@keyframes onlineGlow{
+  0%,100%{box-shadow:0 0 0 0 rgba(34,197,94,.0)}
+  50%{box-shadow:0 0 0 6px rgba(34,197,94,.10)}
+}
+
+@media (prefers-reduced-motion: reduce){
+  html:has(.support-page) #ticket-box.card,
+  html:has(.support-page) .helper-notes,
+  html:has(.support-page) .form-panel:not([hidden]),
+  html:has(.support-page) #close-form:not([hidden]),
+  html:has(.support-page) .badge.status.online{
+    animation:none!important;
+  }
+  html:has(.support-page) .hand.second,
+  html:has(.support-page) .hand.minute,
+  html:has(.support-page) .hand.hour{
+    transition:none!important;
+  }
+  html:has(.support-page) .clock .ring::after{ display:none; }
+}
+
+/* FallBack لون الزرين (يغطي حالتي class: btn-primary أو btn primary) */
+#open-form.btn-primary,
+#close-form.btn-primary,
+#open-form.btn.primary,
+#close-form.btn.primary{
+  background-color: var(--brand-green) !important;
+  background-image: none !important;
+  color:#fff !important;
+  border:1px solid var(--brand-green) !important;
+  border-radius:10px;
+  padding:10px 14px;
+}
+
+#close-form{
+  outline: 8px solid rgba(29,109,90,.08);
+  outline-offset: 6px;
+  border-radius:16px;
+}
+#open-form:hover,
+#close-form:hover{
+  box-shadow:0 10px 22px rgba(0,0,0,.16);
+}
+#open-form:focus,
+#close-form:focus{
+  outline:2px solid rgba(29,109,90,.35);
+  outline-offset:2px;
+}

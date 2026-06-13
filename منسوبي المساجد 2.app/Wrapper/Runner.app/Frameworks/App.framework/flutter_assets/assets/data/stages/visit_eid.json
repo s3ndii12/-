@@ -1,0 +1,38 @@
+[
+  {
+    "id": 401,
+    "sequence": 1,
+    "name": "المسودة",
+    "name_ar": "المسودة"
+  },
+  {
+    "id": 402,
+    "sequence": 2,
+    "name": "MMC05",
+    "name_ar": "MMC05"
+  },
+  {
+    "id": 403,
+    "sequence": 3,
+    "name": "MMC04",
+    "name_ar": "MMC04"
+  },
+  {
+    "id": 404,
+    "sequence": 4,
+    "name": "MMC03",
+    "name_ar": "MMC03"
+  },
+  {
+    "id": 405,
+    "sequence": 5,
+    "name": "MMC02",
+    "name_ar": "MMC02"
+  },
+  {
+    "id": 411,
+    "sequence": 11,
+    "name": "معتمد",
+    "name_ar": "معتمد"
+  }
+]

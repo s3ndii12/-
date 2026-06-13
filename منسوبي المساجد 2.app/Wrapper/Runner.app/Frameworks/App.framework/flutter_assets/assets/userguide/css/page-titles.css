@@ -1,0 +1,101 @@
+/* ============================================================
+   page-titles.css
+   بوكس موحد: عنوان الصفحة + description (بدون لمس عناوين الهيرو)
+   ============================================================ */
+
+/* ✅ استثناء صفحة الدعم التقني (لا نعرض البوكس ولا H1 الافتراضي) */
+.support-page .page-titlebox,
+.support-page .md-content .md-typeset > h1{
+  display:none !important;
+}
+
+/* البوكس الموحد */
+.md-content .md-typeset .page-titlebox{
+  background: var(--theme-grey, #969696) !important;
+  border-radius: 16px !important;
+  padding: 16px 16px 14px !important;
+  box-shadow: 0 10px 18px rgba(0,0,0,.22) !important;
+
+  max-width: 920px;
+  margin: 14px auto 14px !important;
+  text-align: center !important;
+}
+
+/* عنوان الصفحة داخل البوكس فقط (الافتراضي: سطر واحد) */
+.md-content .md-typeset .page-titlebox > h1{
+  margin: 0 !important;
+  padding: 0 !important;
+
+  font-weight: 900 !important;
+  line-height: 1.15 !important;
+  letter-spacing: 0 !important;
+  text-align: center !important;
+  color: #fff !important;
+
+  font-size: clamp(1.30rem, 4.0vw, 2.2rem) !important;
+
+  background: transparent !important;
+  box-shadow: none !important;
+  border: 0 !important;
+
+  /* ✅ المتطلب العام: سطر واحد */
+  white-space: nowrap !important;
+
+  /* ✅ عشان ما يختفي: لو العنوان طويل يظهر مع ... */
+  display: block !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+
+  direction: rtl !important;
+  unicode-bidi: plaintext !important;
+}
+
+/* ✅ استثناء صفحات الأصول فقط: اعرض العنوان كامل (يسمح باللف) */
+.assets-page .md-content .md-typeset .page-titlebox > h1{
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+
+  /* حماية من كسر سطر سيء في العربي */
+  word-break: break-word !important;
+  overflow-wrap: anywhere !important;
+}
+
+/* الوصف تحت العنوان داخل نفس البوكس */
+.md-content .md-typeset .page-titlebox .page-subtitle{
+  display: block;
+  margin-top: 8px !important;
+
+  font-weight: 800 !important;
+  line-height: 1.35 !important;
+  color: rgba(255,255,255,.96) !important;
+
+  font-size: clamp(1.02rem, 3.2vw, 1.2rem) !important;
+
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+}
+
+/* تقليل الفراغ تحت البوكس */
+.md-content .md-typeset .page-titlebox + *{
+  margin-top: 10px !important;
+}
+
+/* ✅ تصغير للجوال (يبقي الشاغرة سطر واحد) */
+@media (max-width: 520px){
+  .md-content .md-typeset .page-titlebox > h1{
+    font-size: clamp(1.05rem, 4.8vw, 1.55rem) !important;
+  }
+}
+@media (max-width: 420px){
+  .md-content .md-typeset .page-titlebox > h1{
+    font-size: clamp(0.98rem, 5.2vw, 1.30rem) !important;
+  }
+}
+@media (max-width: 360px){
+  .md-content .md-typeset .page-titlebox > h1{
+    font-size: 1.00rem !important;
+  }
+}
